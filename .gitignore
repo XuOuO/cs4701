@@ -1,0 +1,41 @@
+# OS-specific junk
+.DS_Store
+Thumbs.db
+
+# Python
+.venv/
+backend/.venv/
+**/__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.egg-info/
+.pytest_cache/
+coverage/
+
+# Node / frontend
+node_modules/
+frontend/node_modules/
+frontend/dist/
+*.tsbuildinfo
+
+# Env & editor
+.env
+.env.*
+*.log
+.idea/
+.vscode/
+
+# Data artifacts
+data/processed/*
+!data/processed/.gitkeep
+
+# Model artifacts (too large for GitHub)
+models/transformer/
+models/**/checkpoint-*/
+*.safetensors
+*.h5
+*.msgpack
+*.ot
+*.pt
+*.pth

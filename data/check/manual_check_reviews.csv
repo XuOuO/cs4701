@@ -1,0 +1,103 @@
+text,rating,label
+"Absolutely loved the ramen; broth was rich and the noodles were perfect.",5,positive
+"Best brunch I've had in months—crispy potatoes, great coffee, and friendly staff.",5,positive
+"Everything tasted fresh and the portions were generous. Would come back soon.",5,positive
+"Super friendly host and the service was quick. Food came out hot and delicious.",5,positive
+"Perfect date spot: quiet lighting, great playlist, and amazing desserts.",5,positive
+"The burger was juicy and the fries were seasoned well. Fast service too.",5,positive
+"Great value for the price and the staff checked on us often.",5,positive
+"The tacos were packed with flavor and the salsa was fantastic.",5,positive
+"Loved the ambience and the pasta was cooked perfectly al dente.",5,positive
+"Came here for a birthday and they made it special—excellent service!",5,positive
+"Coffee was smooth, pastries were fresh, and the barista was kind.",5,positive
+"The steak was tender and the sides were seasoned beautifully.",5,positive
+"Quick wait, clean tables, and the food was exactly what I hoped for.",5,positive
+"The sushi was very fresh and the rolls were made carefully.",5,positive
+"Amazing vegetarian options and everything was well labeled.",5,positive
+"Crispy chicken sandwich was outstanding; spicy mayo was perfect.",5,positive
+"The soup was comforting and the bread was warm. Great lunch spot.",5,positive
+"Loved the spicy curry—lots of flavor without being overwhelming.",5,positive
+"Service was attentive and our drinks were refilled quickly.",5,positive
+"The pizza crust was chewy and the toppings were high quality.",5,positive
+"Great spot for families; staff was patient and the food arrived fast.",5,positive
+"The dessert was incredible and the presentation was beautiful.",5,positive
+"Everything felt homemade and you can tell they care about quality.",5,positive
+"The staff was welcoming and helped us pick great menu items.",5,positive
+"Fantastic seafood—fresh, well seasoned, and cooked properly.",5,positive
+"Clean restaurant, great music, and the food was consistently good.",5,positive
+"I ordered takeout and it was packed well and still hot when I got home.",5,positive
+"The salad was crisp and the dressing was flavorful and balanced.",5,positive
+"Great food and great service—no complaints at all.",5,positive
+"Loved the pho; the broth was fragrant and the herbs were fresh.",5,positive
+"The waiter was attentive and the timing between courses was perfect.",5,positive
+"The breakfast burrito was huge and tasty. Great start to the day.",5,positive
+"Everything was delicious and the staff made us feel welcome.",5,positive
+"My favorite spot in the neighborhood—consistently excellent.",5,positive
+
+"The place was loud and the food was bland. Not worth the price.",2,negative
+"They ran out of multiple menu items and didn’t tell us until we ordered.",2,negative
+"The noodles were mushy and the broth tasted like plain salt water.",1,negative
+"My order came out cold and the staff acted like it was my fault.",1,negative
+"Waited forever for the check even though the restaurant was empty.",2,negative
+"The chicken was dry and overcooked. Sauce couldn’t save it.",2,negative
+"Rude service and the hostess ignored us for ten minutes.",1,negative
+"Food was greasy and I felt sick afterward.",1,negative
+"The coffee tasted burnt and the pastry was stale.",2,negative
+"Our table was dirty and no one cleaned it after we asked.",2,negative
+"The ‘spicy’ dish had zero spice and still tasted bad.",1,negative
+"Overpriced for tiny portions and the flavor was disappointing.",2,negative
+"The fries were soggy and tasted like old oil.",2,negative
+"The soup was lukewarm and watery.",2,negative
+"They messed up our order twice and never apologized.",1,negative
+"The fish smelled off and I couldn’t finish it.",1,negative
+"Service was painfully slow and the server disappeared for long stretches.",2,negative
+"The restaurant was messy and the bathrooms were not clean.",1,negative
+"Everything tasted like it came from a microwave.",2,negative
+"My drink was mostly ice and had almost no flavor.",2,negative
+"The steak was tough and chewy, like rubber.",1,negative
+"We waited 40 minutes just to be seated with plenty of open tables.",1,negative
+"The rice was undercooked and crunchy.",2,negative
+"The pizza arrived burnt on the bottom and cold in the middle.",1,negative
+"The staff seemed annoyed that we were there.",2,negative
+"I found a hair in my food. Completely unacceptable.",1,negative
+"The salad was wilted and brown.",2,negative
+"The sauce was overly sweet and drowned out everything else.",2,negative
+"They charged us for items we never received.",1,negative
+"The sandwich was sloppy and the bread was stale.",2,negative
+"The music was unbearably loud and the service was rude.",2,negative
+"The order took forever and tasted like it sat under a heat lamp.",2,negative
+"Not coming back—poor food quality and even worse service.",1,negative
+
+"Food was good but the service was slow. Overall it was fine.",4,neutral
+"Nice place, but the portion size was smaller than expected.",3,neutral
+"The burger was tasty, though the fries were just okay.",3,neutral
+"Great food, slow service.",3,neutral
+"The coffee was decent but nothing special.",3,neutral
+"I liked the appetizers, but my main dish was a bit bland.",4,neutral
+"Friendly staff, but it took a long time to get seated.",4,neutral
+"The restaurant was clean and the food was average.",3,neutral
+"Some dishes were great and others were disappointing.",4,neutral
+"Good value, but the ambience was too loud for me.",3,neutral
+"The ramen was flavorful, but the noodles were a little overcooked.",4,neutral
+"Service was polite, but they forgot one item and fixed it later.",3,neutral
+"The pizza was fine, but I’ve had better elsewhere.",3,neutral
+"The dessert was excellent, but the entree was only okay.",4,neutral
+"It was a decent lunch—nothing to complain about, nothing amazing.",3,neutral
+"I enjoyed the meal, but the wait time was longer than expected.",4,neutral
+"The food arrived hot, but it lacked seasoning.",3,neutral
+"The tacos were good, but the salsa was too salty.",4,neutral
+"Nice staff, average food, fair price.",3,neutral
+"The place has potential, but consistency needs work.",4,neutral
+"I liked the atmosphere, but the service felt rushed.",4,neutral
+"Good spot for a quick bite, but not a standout.",3,neutral
+"The chicken was juicy, but the sides were bland.",4,neutral
+"The soup was comforting, but the bread was stale.",3,neutral
+"The curry had good flavor, but it was too oily.",4,neutral
+"Waiter was friendly, but drinks took a while to arrive.",4,neutral
+"Overall okay—would come back if I’m nearby.",3,neutral
+"The meal was fine, but the prices felt a bit high.",3,neutral
+"Some staff were helpful, others seemed distracted.",4,neutral
+"The sushi was fresh, but the rolls were small.",4,neutral
+"The salad was fresh, but the dressing was too sweet.",3,neutral
+"Good experience, but not enough to be a favorite.",3,neutral
+"Pretty good food, but the restaurant was noisy and crowded.",4,neutral

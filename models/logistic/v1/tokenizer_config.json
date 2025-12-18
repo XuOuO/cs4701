@@ -1,0 +1,7 @@
+{
+  "lowercase": true,
+  "max_ngram": 2,
+  "ngram_separator": "__",
+  "min_frequency": 2,
+  "vocab_size": 20000
+}
